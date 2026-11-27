@@ -1,24 +1,31 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projeto Minha Coleção</title>
+    <title>Minha Coleção</title>
+    <link rel="stylesheet" href="{% static 'css/estilo.css' %}">
 </head>
 <body>
-    <header>
-        <h1>Minha Coleção</h1>
+    <header class="topo">
+        <div class="marca">
+            <picture>
+                <source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3b6/512.webp" type="image/webp">
+                <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3b6/512.gif" alt="🎶" width="32" height="32">
+            </picture>
+             Minha Coleção</div>
         <nav>
-            <a href="/">Início</a>  
-            <a href="/musica/">Minhas Músicas</a>  
-            <a href="/nova_musica/">+ Nova Música</a>  
+            <a href="/">Início</a>
+            <a href="/musicas/">Minhas Músicas</a>
+            <a href="/musicas/novo/">+ Nova música</a>
             <a href="/admin/">Admin</a>
         </nav>
     </header>
-    <main>
+    <main class="conteudo">
         {% block conteudo %}
         {% endblock %}
     </main>
-    <footer>Projeto Final · UC4 · Senac Pernambuco</footer>
+    <footer class="rodape">Projeto Final · UC4 · Senac Pernambuco</footer>
 </body>
 </html>
